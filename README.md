@@ -4,7 +4,7 @@ A browser-only reminder list styled as a "tideboard": add a message with a date 
 order with the next open reminder highlighted, tick reminders done and clear them. Everything stays in this
 browser's localStorage; a fresh browser starts with three sample reminders.
 
-Live: https://reminders.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://reminders.bookchaowalit.com (deployed by Vercel Git on push to `main`, see `PRODUCT.md`).
 
 ## What it does not do
 

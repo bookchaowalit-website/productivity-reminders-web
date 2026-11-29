@@ -50,10 +50,7 @@ A portfolio visitor, or one person in one browser, who wants a short list of thi
 ## Live URL and deploy state
 
 - Live: https://reminders.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-reminders-frontend` is deployed only by CLI. The last production deploy is the
-  CVE patch (2026-10-23 12:28 +07, commit 6611aa5, Next 16.4.2). Its Git link names the old repository
-  (`bookchaowalit/bookchaowalit-reminders-frontend`), so a push to `main` does not deploy: the live site lags `main`
-  (no Sentry, old template MCP route) until the owner reconnects Vercel Git to this repository (owner action D9).
+- The Vercel project `bookchaowalit-reminders-frontend` is Git-linked to this repository, production branch `main`: a push to `main` starts a production deploy. Verified 2026-11-28 via the Vercel API: production was at commit `e3a98be` (deployed via Vercel Git). CI and the Vercel deploy run separately.
 - `NEXT_PUBLIC_SENTRY_DSN` is set on the Vercel project (Sentry project `productivity-reminders-web`, org
   `personal-yu0`).
 
